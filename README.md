@@ -14,21 +14,21 @@ Kierunek wizualny „Nowoczesny maksymalizm”: papier `#f4ecdf`, kobalt `#1f3fb
 
 ## Uruchomienie
 
-Czysty HTML, CSS i JavaScript, bez budowania. Serwer uruchom z katalogu głównego portfolio (folder nadrzędny):
+Czysty HTML, CSS i JavaScript, bez budowania. Moduły ES wymagają serwera:
 
 ```powershell
-python serve.py 4317
+python serve.py 4319
 ```
 
-Strona będzie pod adresem http://localhost:4317/atelier-stiuk/.
+Strona będzie pod adresem http://localhost:4319/.
 
 ## Testy (Playwright + axe)
 
-Z katalogu głównego portfolio:
-
 ```powershell
-npm run test:stiuk    # testy funkcjonalne, dostępność WCAG 2 AA, budżet rozmiaru
-npm run shots:stiuk   # zrzuty ekranu telefon/komputer do atelier-stiuk/zrzuty/
+npm install
+npx playwright install chromium
+npm test        # testy funkcjonalne, dostępność WCAG 2 AA, budżet rozmiaru
+npm run shots   # zrzuty ekranu telefon/komputer do zrzuty/
 ```
 
 ## Struktura

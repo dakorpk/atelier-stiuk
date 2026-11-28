@@ -3,7 +3,7 @@ const { test, expect } = require('@playwright/test');
 const { fillQuote } = require('./helpers');
 
 const validate = (page, step, data) =>
-  page.evaluate(async ([s, d]) => (await import('/atelier-stiuk/js/wycena.js')).validateStep(s, d), [step, data]);
+  page.evaluate(async ([s, d]) => (await import('/js/wycena.js')).validateStep(s, d), [step, data]);
 
 test.describe('wycena: logika', () => {
   test.beforeEach(async ({ page }) => { await page.goto('./'); });
@@ -37,7 +37,7 @@ test.describe('wycena: logika', () => {
 
   test('numer projektu ma format AS-RR-NNNN', async ({ page }) => {
     const n = await page.evaluate(async () =>
-      (await import('/atelier-stiuk/js/wycena.js')).projectNumber(new Date(2026, 10, 28), () => 0.5));
+      (await import('/js/wycena.js')).projectNumber(new Date(2026, 10, 28), () => 0.5));
     expect(n).toBe('AS-26-5500');
   });
 });

@@ -1,6 +1,7 @@
 // @ts-check
 // Testy Atelier Stiuk. Uruchamianie z katalogu głównego portfolio:
-//   npm run test:stiuk   (zrzuty: npm run shots:stiuk)
+//   Projekt działa samodzielnie: własny serwer (serve.py) na porcie 4319.
+//   Z tego folderu: npm test. Z folderu nadrzędnego portfolio: npm run test:stiuk.
 const { defineConfig, devices } = require('@playwright/test');
 
 module.exports = defineConfig({
@@ -8,7 +9,7 @@ module.exports = defineConfig({
   timeout: 30_000,
   reporter: [['list']],
   use: {
-    baseURL: 'http://localhost:4317/atelier-stiuk/',
+    baseURL: 'http://localhost:4319/',
     locale: 'pl-PL',
     timezoneId: 'Europe/Warsaw',
   },
@@ -29,10 +30,8 @@ module.exports = defineConfig({
     },
   ],
   webServer: {
-    // Wspólny serwer z katalogu głównego portfolio (serve.py), każdy projekt pod własną ścieżką.
-    command: 'python serve.py 4317',
-    cwd: '..',
-    url: 'http://localhost:4317/atelier-stiuk/',
+        command: 'python serve.py 4319',
+    url: 'http://localhost:4319/',
     reuseExistingServer: true,
   },
 });

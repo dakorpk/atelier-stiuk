@@ -45,7 +45,7 @@ test.describe('próbnik materiałów', () => {
 
   test('summarize opisuje wybór słowami', async ({ page }) => {
     const text = await page.evaluate(async () =>
-      (await import('/atelier-stiuk/js/probnik.js')).summarize({ wall: 'kobalt', floor: 'szachownica', accent: 'koral' }));
+      (await import('/js/probnik.js')).summarize({ wall: 'kobalt', floor: 'szachownica', accent: 'koral' }));
     expect(text).toBe('Ściany: kobalt · Posadzka: szachownica czarno-biała · Akcent: koral');
   });
 });

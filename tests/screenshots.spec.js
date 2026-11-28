@@ -1,5 +1,5 @@
 // Zrzuty do przeglądu wizualnego (z katalogu głównego portfolio):
-//   npm run shots:stiuk   → atelier-stiuk/zrzuty/
+//   npm run shots   → zrzuty/
 const path = require('path');
 const { test, expect } = require('@playwright/test');
 const { scrollThrough, fillQuote } = require('./helpers');
