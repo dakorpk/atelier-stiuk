@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Atelier Stiuk — remonty, wykończenia i architektura wnętrz (projekt pokazowy)</title>
+  <meta name="description" content="Pokazowa strona fikcyjnej firmy Atelier Stiuk: remonty, wykończenia wnętrz, poprawki i kompleksowa architektura wnętrz. Projekt portfolio.">
+  <meta name="theme-color" content="#f4ecdf">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,400..900&family=Inter:wght@400;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#tresc">Przejdź do treści</a>
+  <div class="demo-bar" data-demo-bar>Projekt pokazowy. Firma fikcyjna.</div>
+
+  <header class="site-nav" data-nav>
+    <a class="logo" href="#start" aria-label="Atelier Stiuk — początek strony">
+      <span class="logo__mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40"><path d="M6 38 V18 A14 14 0 0 1 34 18 V38" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="20" cy="19" r="4" fill="currentColor"/></svg>
+      </span>
+      <span class="logo__text">Atelier <em>Stiuk</em></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" data-nav-toggle>
+      <span class="nav-toggle__bars" aria-hidden="true"></span><span class="sr-only">Menu</span>
+    </button>
+    <nav id="menu" class="nav-menu" aria-label="Główna">
+      <a href="#uslugi">Usługi</a>
+      <a href="#probnik">Próbnik</a>
+      <a href="#proces">Jak pracujemy</a>
+      <a href="#zasady">Zasady</a>
+      <a href="#kontakt">Kontakt</a>
+      <a class="nav-menu__cta" href="#wycena">Umów wycenę</a>
+    </nav>
+  </header>
+
+  <main id="tresc">
+    <!-- 1. Start: pokój buduje się warstwami, od rzutu do wykończenia -->
+    <section id="start" class="hero" aria-labelledby="hero-title">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__content">
+        <p class="eyebrow">Remonty · Wykończenia · Architektura wnętrz</p>
+        <h1 id="hero-title" class="hero__title"><span class="w" style="--i:0">Remont</span> <em class="w" style="--i:1">z&nbsp;rozmachem.</em></h1>
+        <p class="hero__lead">Robimy remonty, wykończenia wnętrz i poprawki, a do tego kompleksową architekturę wnętrz — od pierwszego rzutu po ostatnią listwę stiukową. Dla ludzi, którzy wolą za dużo koloru niż za mało.</p>
+        <div class="hero__actions">
+          <a class="cta" href="#wycena">Umów wycenę</a>
+          <a class="link-arrow" href="#uslugi">Zobacz, co robimy <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <div class="hero__stage">
+        <div class="hero__sun" aria-hidden="true"></div>
+        <svg class="room room--hero" data-room viewBox="0 0 400 520" aria-hidden="true" focusable="false">
+<defs>
+  <clipPath id="hr-arch"><path d="M20 520 L20 200 A180 180 0 0 1 380 200 L380 520 Z"/></clipPath>
+  <pattern id="hr-stripes" width="16" height="10" patternUnits="userSpaceOnUse"><rect width="16" height="10" class="st-a"/><rect x="8" width="4" height="10" class="st-b"/><rect x="13" width="1" height="10" class="st-b"/></pattern>
+  <pattern id="hr-grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(244,236,223,.14)" stroke-width="1"/></pattern>
+  <filter id="hr-marble" x="0" y="0" width="100%" height="100%"><feTurbulence type="turbulence" baseFrequency="0.012 0.06" numOctaves="3" seed="7"/><feColorMatrix values="0 0 0 0 0.12  0 0 0 0 0.16  0 0 0 0 0.14  -5 0 0 0 1.15"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+</defs>
+<g clip-path="url(#hr-arch)">
+  <rect class="room__blue" width="400" height="520"/>
+  <rect width="400" height="520" fill="url(#hr-grid)"/>
+  <g class="layer layer--plan" data-layer="plan" fill="none">
+    <polygon pathLength="1" points="110,150 290,150 290,360 110,360"/>
+    <path pathLength="1" d="M110 150 L20 0 M290 150 L380 0 M110 360 L20 420 M290 360 L380 420"/>
+    <path pathLength="1" d="M110 320 H290 M110 320 L20 340 M290 320 L380 340"/>
+    <path pathLength="1" d="M172 300 L172 236 A28 28 0 0 1 228 236 L228 300 Z"/>
+    <path pathLength="1" d="M128 362 V304 H272 V362 M120 336 H280"/>
+    <path pathLength="1" d="M170 360 L50 600 M230 360 L350 600 M20 420 H380"/>
+    <path class="dim" pathLength="1" d="M110 132 H290 M110 126 V138 M290 126 V138"/>
+    <text x="200" y="124" text-anchor="middle">4,20</text>
+  </g>
+  <g class="layer layer--tynk" data-layer="tynk">
+    <polygon class="plaster" points="20,0 380,0 290,150 110,150"/>
+    <polygon class="plaster" points="20,0 110,150 110,360 20,420"/><polygon class="plaster" points="380,0 290,150 290,360 380,420"/>
+    <polygon class="plaster" points="110,150 290,150 290,360 110,360"/>
+  </g>
+  <g class="layer layer--farba" data-layer="farba">
+    <polygon data-part="side" points="20,0 110,150 110,360 20,420"/><polygon data-part="side" points="380,0 290,150 290,360 380,420"/>
+    <polygon data-part="wall" points="110,150 290,150 290,360 110,360"/>
+  </g>
+  <g class="layer layer--tapeta" data-layer="tapeta">
+    <rect x="110" y="150" width="180" height="170" fill="url(#hr-stripes)"/>
+    <path class="cornice" d="M110 150 H290 V156 H110 Z"/>
+  </g>
+  <g class="layer layer--marmur" data-layer="marmur">
+    <polygon class="marble" points="110,320 290,320 290,360 110,360"/><polygon class="marble" points="110,320 110,360 20,420 20,340"/><polygon class="marble" points="290,320 290,360 380,420 380,340"/>
+    <polygon points="110,320 290,320 290,360 110,360" fill="#fff" filter="url(#hr-marble)"/>
+    <polygon points="110,320 110,360 20,420 20,340" fill="#fff" filter="url(#hr-marble)"/>
+    <polygon points="290,320 290,360 380,420 380,340" fill="#fff" filter="url(#hr-marble)"/>
+    <path class="gold-line" d="M110 320 H290 M20 340 L110 320 M290 320 L380 340"/>
+  </g>
+  <g class="layer layer--posadzka" data-layer="posadzka"><g class="row" style="--r:0"><polygon data-part="tile-a" points="110,360 140,360 133.3,366.7 100,366.7"/><polygon data-part="tile-b" points="140,360 170,360 166.7,366.7 133.3,366.7"/><polygon data-part="tile-a" points="170,360 200,360 200,366.7 166.7,366.7"/><polygon data-part="tile-b" points="200,360 230,360 233.3,366.7 200,366.7"/><polygon data-part="tile-a" points="230,360 260,360 266.7,366.7 233.3,366.7"/><polygon data-part="tile-b" points="260,360 290,360 300,366.7 266.7,366.7"/></g><g class="row" style="--r:1"><polygon data-part="tile-b" points="100,366.7 133.3,366.7 125,375 87.5,375"/><polygon data-part="tile-a" points="133.3,366.7 166.7,366.7 162.5,375 125,375"/><polygon data-part="tile-b" points="166.7,366.7 200,366.7 200,375 162.5,375"/><polygon data-part="tile-a" points="200,366.7 233.3,366.7 237.5,375 200,375"/><polygon data-part="tile-b" points="233.3,366.7 266.7,366.7 275,375 237.5,375"/><polygon data-part="tile-a" points="266.7,366.7 300,366.7 312.5,375 275,375"/></g><g class="row" style="--r:2"><polygon data-part="tile-a" points="87.5,375 125,375 114.3,385.7 71.4,385.7"/><polygon data-part="tile-b" points="125,375 162.5,375 157.1,385.7 114.3,385.7"/><polygon data-part="tile-a" points="162.5,375 200,375 200,385.7 157.1,385.7"/><polygon data-part="tile-b" points="200,375 237.5,375 242.9,385.7 200,385.7"/><polygon data-part="tile-a" points="237.5,375 275,375 285.7,385.7 242.9,385.7"/><polygon data-part="tile-b" points="275,375 312.5,375 328.6,385.7 285.7,385.7"/></g><g class="row" style="--r:3"><polygon data-part="tile-b" points="71.4,385.7 114.3,385.7 100,400 50,400"/><polygon data-part="tile-a" points="114.3,385.7 157.1,385.7 150,400 100,400"/><polygon data-part="tile-b" points="157.1,385.7 200,385.7 200,400 150,400"/><polygon data-part="tile-a" points="200,385.7 242.9,385.7 250,400 200,400"/><polygon data-part="tile-b" points="242.9,385.7 285.7,385.7 300,400 250,400"/><polygon data-part="tile-a" points="285.7,385.7 328.6,385.7 350,400 300,400"/></g><g class="row" style="--r:4"><polygon data-part="tile-a" points="50,400 100,400 80,420 20,420"/><polygon data-part="tile-b" points="100,400 150,400 140,420 80,420"/><polygon data-part="tile-a" points="150,400 200,400 200,420 140,420"/><polygon data-part="tile-b" points="200,400 250,400 260,420 200,420"/><polygon data-part="tile-a" points="250,400 300,400 320,420 260,420"/><polygon data-part="tile-b" points="300,400 350,400 380,420 320,420"/></g><g class="row" style="--r:5"><polygon data-part="tile-b" points="20,420 80,420 50,450 -25,450"/><polygon data-part="tile-a" points="80,420 140,420 125,450 50,450"/><polygon data-part="tile-b" points="140,420 200,420 200,450 125,450"/><polygon data-part="tile-a" points="200,420 260,420 275,450 200,450"/><polygon data-part="tile-b" points="260,420 320,420 350,450 275,450"/><polygon data-part="tile-a" points="320,420 380,420 425,450 350,450"/></g><g class="row" style="--r:6"><polygon data-part="tile-a" points="-25,450 50,450 0,500 -100,500"/><polygon data-part="tile-b" points="50,450 125,450 100,500 0,500"/><polygon data-part="tile-a" points="125,450 200,450 200,500 100,500"/><polygon data-part="tile-b" points="200,450 275,450 300,500 200,500"/><polygon data-part="tile-a" points="275,450 350,450 400,500 300,500"/><polygon data-part="tile-b" points="350,450 425,450 500,500 400,500"/></g><g class="row" style="--r:7"><polygon data-part="tile-b" points="-100,500 0,500 -100,600 -250,600"/><polygon data-part="tile-a" points="0,500 100,500 50,600 -100,600"/><polygon data-part="tile-b" points="100,500 200,500 200,600 50,600"/><polygon data-part="tile-a" points="200,500 300,500 350,600 200,600"/><polygon data-part="tile-b" points="300,500 400,500 500,600 350,600"/><polygon data-part="tile-a" points="400,500 500,500 650,600 500,600"/></g></g>
+  <g class="layer layer--detale" data-layer="detale">
+    <g class="rosette"><ellipse cx="200" cy="100" rx="40" ry="11"/><ellipse cx="200" cy="100" rx="26" ry="7"/><ellipse cx="200" cy="100" rx="11" ry="3"/></g>
+    <path class="cord" d="M200 103 V176"/>
+    <path data-part="accent" class="lamp" d="M184 192 Q200 168 216 192 Z"/>
+    <ellipse class="glow" cx="200" cy="198" rx="30" ry="9"/>
+    <path class="mirror" d="M172 300 L172 236 A28 28 0 0 1 228 236 L228 300 Z"/>
+    <path class="mirror-glass" d="M178 298 L178 237 A22 22 0 0 1 222 237 L222 298 Z"/>
+    <g class="sofa"><path data-part="accent" d="M126 334 Q126 304 150 304 H250 Q274 304 274 334 Z"/><rect data-part="accent" x="118" y="330" width="164" height="26" rx="10"/><rect class="sofa-shade" x="118" y="346" width="164" height="10" rx="5"/><rect class="leg" x="128" y="356" width="5" height="9"/><rect class="leg" x="267" y="356" width="5" height="9"/></g>
+    <g class="plant"><path class="leaf" d="M338 446 C310 420 300 380 316 360 C330 384 340 412 338 446Z"/><path class="leaf" d="M342 446 C352 404 372 382 392 380 C388 410 366 436 342 446Z"/><path class="leaf" d="M340 446 C326 430 290 424 276 432 C296 450 322 454 340 446Z"/><path class="pot" d="M318 444 H362 L354 500 H326 Z"/></g>
+    <g class="frame-art"><polygon class="art-frame" points="40,190 86,212 86,282 40,288"/><polygon data-part="accent" points="48,202 78,216 78,274 48,279"/></g>
+  </g>
+</g>
+<path class="arch-frame" d="M20 520 L20 200 A180 180 0 0 1 380 200 L380 520 Z"/>
+<path class="arch-frame arch-frame--inner" d="M32 520 L32 200 A168 168 0 0 1 368 200 L368 520"/>
+</svg>
+        <svg class="stamp" viewBox="0 0 120 120" aria-hidden="true" focusable="false">
+          <defs><path id="stamp-circle" d="M60 60 m-46 0 a46 46 0 1 1 92 0 a46 46 0 1 1 -92 0"/></defs>
+          <circle cx="60" cy="60" r="58" class="stamp__bg"/>
+          <text><textPath href="#stamp-circle">OD RZUTU DO WNĘTRZA · ATELIER STIUK · </textPath></text>
+          <path class="stamp__star" d="M60 44 L64 56 L76 60 L64 64 L60 76 L56 64 L44 60 L56 56 Z"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 2. Pasek przewijany -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Remonty</span><i>✦</i><span>Wykończenia</span><i>✦</i><span>Poprawki</span><i>✦</i><span>Architektura wnętrz</span><i>✦</i>
+        <span>Remonty</span><i>✦</i><span>Wykończenia</span><i>✦</i><span>Poprawki</span><i>✦</i><span>Architektura wnętrz</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- 3. Co robimy -->
+    <section id="uslugi" class="services" aria-labelledby="uslugi-title">
+      <div class="section-head reveal">
+        <p class="eyebrow">Co robimy</p>
+        <h2 id="uslugi-title">Cztery fachy, <em>jedna ekipa.</em></h2>
+        <p class="section-lead">Możesz przyjść z całym mieszkaniem albo z jedną krzywą listwą. Każde zlecenie prowadzi ta sama ekipa, od pierwszego pomiaru do odbioru.</p>
+      </div>
+      <div class="services__grid">
+        <article class="service service--remont reveal" style="--d:0">
+          <div class="service__swatch" aria-hidden="true"><span>01</span></div>
+          <div class="service__body">
+            <h3>Remonty</h3>
+            <p>Od skucia starych płytek po nowe instalacje. Prowadzimy remont od rzutu do ostatniego sprzątania.</p>
+            <ul>
+              <li>Wyburzenia i nowe ścianki działowe</li>
+              <li>Instalacje elektryczne i wodno-kanalizacyjne</li>
+              <li>Tynki, wylewki, gładzie</li>
+              <li>Wymiana okien, drzwi i parapetów</li>
+            </ul>
+          </div>
+        </article>
+        <article class="service service--wykonczenia reveal" style="--d:1">
+          <div class="service__swatch" aria-hidden="true"><span>02</span></div>
+          <div class="service__body">
+            <h3>Wykończenia wnętrz</h3>
+            <p>Tu zaczyna się przepych: kamień, tapeta, sztukateria i kolor nawet na suficie.</p>
+            <ul>
+              <li>Płytki wielkoformatowe, mozaiki, lastryko</li>
+              <li>Tapety, sztukateria i listwy stiukowe</li>
+              <li>Farby z efektem: wapno, beton, przecierki</li>
+              <li>Zabudowy stolarskie na wymiar</li>
+            </ul>
+          </div>
+        </article>
+        <article class="service service--poprawki reveal" style="--d:2">
+          <div class="service__swatch" aria-hidden="true"><span>03</span></div>
+          <div class="service__body">
+            <h3>Poprawki</h3>
+            <p>Pęknięta fuga, odklejona listwa, drzwi, które się nie domykają. Małe zlecenia robimy tak samo starannie jak duże.</p>
+            <ul>
+              <li>Fugi, silikony i uszczelnienia</li>
+              <li>Regulacja drzwi i okien</li>
+              <li>Naprawy ścian po zalaniu i pęknięciach</li>
+              <li>Poprawki po innych ekipach</li>
+            </ul>
+          </div>
+        </article>
+        <article class="service service--architektura reveal" style="--d:3">
+          <div class="service__swatch" aria-hidden="true"><span>04</span></div>
+          <div class="service__body">
+            <h3>Architektura wnętrz</h3>
+            <p>Projekt od pierwszego szkicu: układ, światło, materiały i kosztorys, zanim kupisz choćby jedną płytkę.</p>
+            <ul>
+              <li>Inwentaryzacja i rzuty</li>
+              <li>Koncepcja z próbnikiem materiałów</li>
+              <li>Wizualizacje i rysunki wykonawcze</li>
+              <li>Nadzór autorski na budowie</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. Próbnik materiałów -->
+    <section id="probnik" class="probnik scallop-top" aria-labelledby="probnik-title" data-probnik>
+      <div class="section-head reveal">
+        <p class="eyebrow">Próbnik</p>
+        <h2 id="probnik-title">Złóż wnętrze, <em>zanim je zbudujemy.</em></h2>
+        <p class="section-lead">Tak zaczynamy każdy projekt: na stole leżą próbki, a my zestawiamy je, aż zagrają. Wybierz kolor ścian, posadzkę i akcent.</p>
+      </div>
+      <div class="probnik__layout">
+        <div class="probnik__preview reveal">
+          <svg class="room room--probnik" data-room viewBox="0 0 400 520" role="img" aria-labelledby="probnik-room-title" focusable="false">
+<title id="probnik-room-title">Podgląd wnętrza w wybranym zestawie</title>
+<defs>
+  <clipPath id="pr-arch"><path d="M20 520 L20 200 A180 180 0 0 1 380 200 L380 520 Z"/></clipPath>
+  <pattern id="pr-stripes" width="16" height="10" patternUnits="userSpaceOnUse"><rect width="16" height="10" class="st-a"/><rect x="8" width="4" height="10" class="st-b"/><rect x="13" width="1" height="10" class="st-b"/></pattern>
+  <pattern id="pr-grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(244,236,223,.14)" stroke-width="1"/></pattern>
+  <filter id="pr-marble" x="0" y="0" width="100%" height="100%"><feTurbulence type="turbulence" baseFrequency="0.012 0.06" numOctaves="3" seed="7"/><feColorMatrix values="0 0 0 0 0.12  0 0 0 0 0.16  0 0 0 0 0.14  -5 0 0 0 1.15"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+</defs>
+<g clip-path="url(#pr-arch)">
+  <polygon class="plaster" points="20,0 380,0 290,150 110,150"/>
+  <polygon data-part="side" points="20,0 110,150 110,360 20,420"/><polygon data-part="side" points="380,0 290,150 290,360 380,420"/>
+  <polygon data-part="wall" points="110,150 290,150 290,360 110,360"/>
+  <rect x="110" y="150" width="180" height="170" fill="url(#pr-stripes)"/>
+  <path class="cornice" d="M110 150 H290 V156 H110 Z"/>
+  <polygon class="marble" points="110,320 290,320 290,360 110,360"/><polygon class="marble" points="110,320 110,360 20,420 20,340"/><polygon class="marble" points="290,320 290,360 380,420 380,340"/>
+  <polygon points="110,320 290,320 290,360 110,360" fill="#fff" filter="url(#pr-marble)"/>
+  <polygon points="110,320 110,360 20,420 20,340" fill="#fff" filter="url(#pr-marble)"/>
+  <polygon points="290,320 290,360 380,420 380,340" fill="#fff" filter="url(#pr-marble)"/>
+  <path class="gold-line" d="M110 320 H290 M20 340 L110 320 M290 320 L380 340"/>
+  <g><g class="row" style="--r:0"><polygon data-part="tile-a" points="110,360 140,360 133.3,366.7 100,366.7"/><polygon data-part="tile-b" points="140,360 170,360 166.7,366.7 133.3,366.7"/><polygon data-part="tile-a" points="170,360 200,360 200,366.7 166.7,366.7"/><polygon data-part="tile-b" points="200,360 230,360 233.3,366.7 200,366.7"/><polygon data-part="tile-a" points="230,360 260,360 266.7,366.7 233.3,366.7"/><polygon data-part="tile-b" points="260,360 290,360 300,366.7 266.7,366.7"/></g><g class="row" style="--r:1"><polygon data-part="tile-b" points="100,366.7 133.3,366.7 125,375 87.5,375"/><polygon data-part="tile-a" points="133.3,366.7 166.7,366.7 162.5,375 125,375"/><polygon data-part="tile-b" points="166.7,366.7 200,366.7 200,375 162.5,375"/><polygon data-part="tile-a" points="200,366.7 233.3,366.7 237.5,375 200,375"/><polygon data-part="tile-b" points="233.3,366.7 266.7,366.7 275,375 237.5,375"/><polygon data-part="tile-a" points="266.7,366.7 300,366.7 312.5,375 275,375"/></g><g class="row" style="--r:2"><polygon data-part="tile-a" points="87.5,375 125,375 114.3,385.7 71.4,385.7"/><polygon data-part="tile-b" points="125,375 162.5,375 157.1,385.7 114.3,385.7"/><polygon data-part="tile-a" points="162.5,375 200,375 200,385.7 157.1,385.7"/><polygon data-part="tile-b" points="200,375 237.5,375 242.9,385.7 200,385.7"/><polygon data-part="tile-a" points="237.5,375 275,375 285.7,385.7 242.9,385.7"/><polygon data-part="tile-b" points="275,375 312.5,375 328.6,385.7 285.7,385.7"/></g><g class="row" style="--r:3"><polygon data-part="tile-b" points="71.4,385.7 114.3,385.7 100,400 50,400"/><polygon data-part="tile-a" points="114.3,385.7 157.1,385.7 150,400 100,400"/><polygon data-part="tile-b" points="157.1,385.7 200,385.7 200,400 150,400"/><polygon data-part="tile-a" points="200,385.7 242.9,385.7 250,400 200,400"/><polygon data-part="tile-b" points="242.9,385.7 285.7,385.7 300,400 250,400"/><polygon data-part="tile-a" points="285.7,385.7 328.6,385.7 350,400 300,400"/></g><g class="row" style="--r:4"><polygon data-part="tile-a" points="50,400 100,400 80,420 20,420"/><polygon data-part="tile-b" points="100,400 150,400 140,420 80,420"/><polygon data-part="tile-a" points="150,400 200,400 200,420 140,420"/><polygon data-part="tile-b" points="200,400 250,400 260,420 200,420"/><polygon data-part="tile-a" points="250,400 300,400 320,420 260,420"/><polygon data-part="tile-b" points="300,400 350,400 380,420 320,420"/></g><g class="row" style="--r:5"><polygon data-part="tile-b" points="20,420 80,420 50,450 -25,450"/><polygon data-part="tile-a" points="80,420 140,420 125,450 50,450"/><polygon data-part="tile-b" points="140,420 200,420 200,450 125,450"/><polygon data-part="tile-a" points="200,420 260,420 275,450 200,450"/><polygon data-part="tile-b" points="260,420 320,420 350,450 275,450"/><polygon data-part="tile-a" points="320,420 380,420 425,450 350,450"/></g><g class="row" style="--r:6"><polygon data-part="tile-a" points="-25,450 50,450 0,500 -100,500"/><polygon data-part="tile-b" points="50,450 125,450 100,500 0,500"/><polygon data-part="tile-a" points="125,450 200,450 200,500 100,500"/><polygon data-part="tile-b" points="200,450 275,450 300,500 200,500"/><polygon data-part="tile-a" points="275,450 350,450 400,500 300,500"/><polygon data-part="tile-b" points="350,450 425,450 500,500 400,500"/></g><g class="row" style="--r:7"><polygon data-part="tile-b" points="-100,500 0,500 -100,600 -250,600"/><polygon data-part="tile-a" points="0,500 100,500 50,600 -100,600"/><polygon data-part="tile-b" points="100,500 200,500 200,600 50,600"/><polygon data-part="tile-a" points="200,500 300,500 350,600 200,600"/><polygon data-part="tile-b" points="300,500 400,500 500,600 350,600"/><polygon data-part="tile-a" points="400,500 500,500 650,600 500,600"/></g></g>
+  <g class="rosette"><ellipse cx="200" cy="100" rx="40" ry="11"/><ellipse cx="200" cy="100" rx="26" ry="7"/><ellipse cx="200" cy="100" rx="11" ry="3"/></g>
+  <path class="cord" d="M200 103 V176"/>
+  <path data-part="accent" class="lamp" d="M184 192 Q200 168 216 192 Z"/>
+  <path class="mirror" d="M172 300 L172 236 A28 28 0 0 1 228 236 L228 300 Z"/>
+  <path class="mirror-glass" d="M178 298 L178 237 A22 22 0 0 1 222 237 L222 298 Z"/>
+  <g class="sofa"><path data-part="accent" d="M126 334 Q126 304 150 304 H250 Q274 304 274 334 Z"/><rect data-part="accent" x="118" y="330" width="164" height="26" rx="10"/><rect class="sofa-shade" x="118" y="346" width="164" height="10" rx="5"/><rect class="leg" x="128" y="356" width="5" height="9"/><rect class="leg" x="267" y="356" width="5" height="9"/></g>
+  <g class="plant"><path class="leaf" d="M338 446 C310 420 300 380 316 360 C330 384 340 412 338 446Z"/><path class="leaf" d="M342 446 C352 404 372 382 392 380 C388 410 366 436 342 446Z"/><path class="leaf" d="M340 446 C326 430 290 424 276 432 C296 450 322 454 340 446Z"/><path class="pot" d="M318 444 H362 L354 500 H326 Z"/></g>
+  <g class="frame-art"><polygon class="art-frame" points="40,190 86,212 86,282 40,288"/><polygon data-part="accent" points="48,202 78,216 78,274 48,279"/></g>
+</g>
+<path class="arch-frame" d="M20 520 L20 200 A180 180 0 0 1 380 200 L380 520 Z"/>
+</svg>
+        </div>
+        <form class="probnik__board reveal" aria-label="Wybór materiałów" data-probnik-form>
+          <fieldset class="swatches">
+            <legend>Ściany</legend>
+            <label class="swatch"><input type="radio" name="wall" value="zielen" checked><span class="swatch__chip" style="--c:#0e4a3a"></span><span>Butelkowa zieleń</span></label>
+            <label class="swatch"><input type="radio" name="wall" value="kobalt"><span class="swatch__chip" style="--c:#1f3fb8"></span><span>Kobalt</span></label>
+            <label class="swatch"><input type="radio" name="wall" value="ochra"><span class="swatch__chip" style="--c:#e3a21a"></span><span>Ochra</span></label>
+            <label class="swatch"><input type="radio" name="wall" value="roz"><span class="swatch__chip" style="--c:#e8b4b0"></span><span>Pudrowy róż</span></label>
+          </fieldset>
+          <fieldset class="swatches">
+            <legend>Posadzka</legend>
+            <label class="swatch"><input type="radio" name="floor" value="szachownica" checked><span class="swatch__chip swatch__chip--tile" style="--c:#1b1512;--c2:#f4ecdf"></span><span>Szachownica czarno-biała</span></label>
+            <label class="swatch"><input type="radio" name="floor" value="terakota"><span class="swatch__chip swatch__chip--tile" style="--c:#b8321a;--c2:#f4ecdf"></span><span>Terakota i krem</span></label>
+            <label class="swatch"><input type="radio" name="floor" value="zielen"><span class="swatch__chip swatch__chip--tile" style="--c:#0e4a3a;--c2:#efe6d6"></span><span>Zieleń i krem</span></label>
+          </fieldset>
+          <fieldset class="swatches">
+            <legend>Akcent</legend>
+            <label class="swatch"><input type="radio" name="accent" value="koral" checked><span class="swatch__chip" style="--c:#ff5a3c"></span><span>Koral</span></label>
+            <label class="swatch"><input type="radio" name="accent" value="ochra"><span class="swatch__chip" style="--c:#e3a21a"></span><span>Ochra</span></label>
+            <label class="swatch"><input type="radio" name="accent" value="kobalt"><span class="swatch__chip" style="--c:#1f3fb8"></span><span>Kobalt</span></label>
+          </fieldset>
+          <p class="probnik__summary" data-probnik-summary aria-live="polite">Ściany: butelkowa zieleń · Posadzka: szachownica czarno-biała · Akcent: koral</p>
+          <div class="probnik__actions">
+            <button type="button" class="btn btn--ghost" data-probnik-random>Zaskocz mnie</button>
+            <a class="cta cta--small" href="#wycena">Chcę takie wnętrze</a>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- 5. Jak pracujemy -->
+    <section id="proces" class="process" aria-labelledby="proces-title">
+      <div class="section-head reveal">
+        <p class="eyebrow">Jak pracujemy</p>
+        <h2 id="proces-title">Od rozmowy <em>do odbioru.</em></h2>
+      </div>
+      <ol class="process__list">
+        <li class="step reveal"><span class="step__no" aria-hidden="true">I</span><h3>Rozmowa</h3><p>Opowiadasz, co Ci przeszkadza i co kochasz we wnętrzach. Bez zobowiązań.</p></li>
+        <li class="step reveal"><span class="step__no" aria-hidden="true">II</span><h3>Pomiar i koncepcja</h3><p>Przyjeżdżamy z dalmierzem i próbnikiem. Robimy rzut i pierwszą koncepcję.</p></li>
+        <li class="step reveal"><span class="step__no" aria-hidden="true">III</span><h3>Kosztorys</h3><p>Rozpisany na pozycje: materiał, robocizna, termin. Bez gwiazdek drobnym drukiem.</p></li>
+        <li class="step reveal"><span class="step__no" aria-hidden="true">IV</span><h3>Budowa z dziennikiem</h3><p>Codziennie zdjęcia i krótka notatka: co zrobione, co jutro.</p></li>
+        <li class="step reveal"><span class="step__no" aria-hidden="true">V</span><h3>Odbiór i poprawki</h3><p>Przechodzimy razem z listą. Każdą uwagę poprawiamy przed ostatnią fakturą.</p></li>
+      </ol>
+    </section>
+
+    <!-- 6. Zasady zamiast opinii -->
+    <section id="zasady" class="rules" aria-labelledby="zasady-title">
+      <div class="section-head reveal">
+        <p class="eyebrow">Nasze zasady</p>
+        <h2 id="zasady-title">Przepych tak, <em>bałagan nie.</em></h2>
+        <p class="section-lead">Nie pokazujemy wymyślonych opinii. Zamiast nich spisaliśmy, czego możesz od nas wymagać.</p>
+      </div>
+      <div class="rules__grid">
+        <article class="rule reveal" style="--d:0"><h3>Kosztorys przed pierwszym uderzeniem młotka.</h3><p>Zanim cokolwiek skujemy, wiesz, ile to kosztuje i z czego wynika każda kwota.</p></article>
+        <article class="rule reveal" style="--d:1"><h3>Sprzątamy codziennie, nie na koniec.</h3><p>Folia, odkurzacz przemysłowy, uporządkowane narzędzia. Mieszkasz obok budowy, nie na niej.</p></article>
+        <article class="rule reveal" style="--d:2"><h3>Jeden kierownik, jeden numer.</h3><p>Nie szukasz, kto odpowiada za płytki, a kto za prąd. Dzwonisz do jednej osoby.</p></article>
+        <article class="rule reveal" style="--d:3"><h3>Przepych z rozsądkiem.</h3><p>Lubimy odważne wnętrza, ale odradzimy materiał, który nie wytrzyma Twojego życia codziennego.</p></article>
+      </div>
+    </section>
+
+    <!-- 7. Konfigurator wyceny -->
+    <section id="wycena" class="quote" aria-labelledby="wycena-title">
+      <div class="section-head reveal">
+        <p class="eyebrow">Umów wycenę</p>
+        <h2 id="wycena-title">Trzy kroki <em>do kosztorysu.</em></h2>
+        <p class="section-lead">Opisz, co chcesz zrobić, a przygotujemy kartę projektu. To projekt pokazowy: formularz niczego nie wysyła ani nie zapisuje.</p>
+      </div>
+
+      <div class="quote__panel">
+        <div class="quote__progress" data-quote-progress role="progressbar" aria-label="Postęp wyceny" aria-valuemin="1" aria-valuemax="3" aria-valuenow="1" aria-valuetext="Krok 1 z 3">
+          <span class="quote__progress-bar"></span>
+          <ol class="quote__progress-steps" aria-hidden="true"><li>Zakres</li><li>Wnętrze</li><li>Kontakt</li></ol>
+        </div>
+
+        <form id="quote" class="quote__form" novalidate data-quote>
+          <fieldset class="qstep" data-step="1">
+            <legend tabindex="-1">1. Co robimy?</legend>
+            <fieldset class="group">
+              <legend>Zakres prac <span class="hint">(możesz wybrać kilka)</span></legend>
+              <div class="chips">
+                <label class="chip"><input type="checkbox" name="scope" value="remont" aria-describedby="err-scope"><span>Remonty</span></label>
+                <label class="chip"><input type="checkbox" name="scope" value="wykonczenie" aria-describedby="err-scope"><span>Wykończenie wnętrz</span></label>
+                <label class="chip"><input type="checkbox" name="scope" value="poprawki" aria-describedby="err-scope"><span>Poprawki</span></label>
+                <label class="chip"><input type="checkbox" name="scope" value="architektura" aria-describedby="err-scope"><span>Architektura wnętrz</span></label>
+              </div>
+              <p class="error" id="err-scope" data-error="scope"></p>
+            </fieldset>
+            <fieldset class="group">
+              <legend>Gdzie?</legend>
+              <div class="chips">
+                <label class="chip"><input type="radio" name="place" value="mieszkanie" aria-describedby="err-place"><span>Mieszkanie</span></label>
+                <label class="chip"><input type="radio" name="place" value="dom" aria-describedby="err-place"><span>Dom</span></label>
+                <label class="chip"><input type="radio" name="place" value="lokal" aria-describedby="err-place"><span>Lokal usługowy</span></label>
+              </div>
+              <p class="error" id="err-place" data-error="place"></p>
+            </fieldset>
+            <div class="qstep__nav"><button type="button" class="btn" data-next>Dalej</button></div>
+          </fieldset>
+
+          <fieldset class="qstep" data-step="2" hidden>
+            <legend tabindex="-1">2. Jakie to wnętrze?</legend>
+            <div class="field">
+              <label for="q-area">Metraż (m²)</label>
+              <input id="q-area" name="area" type="text" inputmode="decimal" autocomplete="off" aria-describedby="err-area">
+              <p class="error" id="err-area" data-error="area"></p>
+            </div>
+            <fieldset class="group">
+              <legend>W jakim jest stanie?</legend>
+              <div class="chips">
+                <label class="chip"><input type="radio" name="condition" value="deweloperski" aria-describedby="err-condition"><span>Stan deweloperski</span></label>
+                <label class="chip"><input type="radio" name="condition" value="odswiezenie" aria-describedby="err-condition"><span>Do odświeżenia</span></label>
+                <label class="chip"><input type="radio" name="condition" value="remont" aria-describedby="err-condition"><span>Do generalnego remontu</span></label>
+              </div>
+              <p class="error" id="err-condition" data-error="condition"></p>
+            </fieldset>
+            <div class="field">
+              <label for="q-notes">Coś jeszcze? <span class="hint">(opcjonalnie)</span></label>
+              <textarea id="q-notes" name="notes" rows="3" maxlength="500" aria-describedby="err-notes"></textarea>
+              <p class="error" id="err-notes" data-error="notes"></p>
+            </div>
+            <div class="qstep__nav"><button type="button" class="btn btn--ghost" data-back>Wstecz</button><button type="button" class="btn" data-next>Dalej</button></div>
+          </fieldset>
+
+          <fieldset class="qstep" data-step="3" hidden>
+            <legend tabindex="-1">3. Kiedy i jak się skontaktować?</legend>
+            <div class="field">
+              <label for="q-start">Kiedy chcesz zacząć?</label>
+              <select id="q-start" name="start" aria-describedby="err-start">
+                <option value="">Wybierz…</option>
+                <option value="asap">Jak najszybciej</option>
+                <option value="3m">W ciągu 3 miesięcy</option>
+                <option value="6m">Za 3–6 miesięcy</option>
+                <option value="nie-wiem">Jeszcze nie wiem</option>
+              </select>
+              <p class="error" id="err-start" data-error="start"></p>
+            </div>
+            <div class="field">
+              <label for="q-name">Imię</label>
+              <input id="q-name" name="name" type="text" autocomplete="given-name" aria-describedby="err-name">
+              <p class="error" id="err-name" data-error="name"></p>
+            </div>
+            <div class="field">
+              <label for="q-contact">Telefon lub e-mail</label>
+              <input id="q-contact" name="contact" type="text" autocomplete="off" aria-describedby="err-contact">
+              <p class="error" id="err-contact" data-error="contact"></p>
+            </div>
+            <div class="qstep__nav"><button type="button" class="btn btn--ghost" data-back>Wstecz</button><button type="submit" class="btn">Pokaż kartę projektu</button></div>
+          </fieldset>
+        </form>
+
+        <section id="project-card" class="card" tabindex="-1" hidden aria-labelledby="card-title">
+          <header class="card__head">
+            <h3 id="card-title">Karta projektu</h3>
+            <p class="card__no">nr <strong data-card="number"></strong></p>
+          </header>
+          <dl class="card__grid">
+            <div><dt>Zakres</dt><dd data-card="scope"></dd></div>
+            <div><dt>Miejsce</dt><dd data-card="place"></dd></div>
+            <div><dt>Metraż</dt><dd data-card="area"></dd></div>
+            <div><dt>Stan</dt><dd data-card="condition"></dd></div>
+            <div><dt>Start</dt><dd data-card="start"></dd></div>
+            <div><dt>Kontakt</dt><dd data-card="contact"></dd></div>
+            <div class="card__wide"><dt>Zestaw z próbnika</dt><dd data-card="palette"></dd></div>
+            <div class="card__wide" data-card-notes-row hidden><dt>Uwagi</dt><dd data-card="notes"></dd></div>
+          </dl>
+          <p class="card__stamp" aria-hidden="true">Projekt pokazowy</p>
+          <p class="card__demo">To projekt pokazowy: nic nie zostało wysłane ani zapisane. W prawdziwej firmie w tym miejscu zadzwonilibyśmy, żeby umówić pomiar.</p>
+          <button type="button" class="btn btn--ghost" data-restart>Zacznij od nowa</button>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer id="kontakt" class="footer scallop-top" aria-labelledby="kontakt-title">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <p class="footer__logo">Atelier <em>Stiuk</em></p>
+        <p>Remonty, wykończenia, poprawki i architektura wnętrz. Od rzutu do wnętrza.</p>
+      </div>
+      <div>
+        <h2 id="kontakt-title">Kontakt</h2>
+        <ul class="footer__list">
+          <li>ul. Przykładowa 12, 00-000 Miasto <span class="tag">adres fikcyjny</span></li>
+          <li>+48 000 000 000 <span class="tag">numer fikcyjny</span></li>
+          <li>kontakt@atelier-stiuk.example</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Godziny</h2>
+        <ul class="footer__list">
+          <li>pn–pt: 8:00–18:00</li>
+          <li>sob: 9:00–14:00, tylko pomiary</li>
+          <li>niedz.: zamknięte</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__meta">
+      <p>Projekt portfolio: Oskar Piwowar (<a href="https://github.com/dakorpk">github.com/dakorpk</a>). Atelier Stiuk to firma fikcyjna.</p>
+      <p>Fonty: <a href="https://fonts.google.com/specimen/Fraunces">Fraunces</a>, <a href="https://fonts.google.com/specimen/Inter">Inter</a> (Google Fonts). Grafika rysowana w SVG i CSS.</p>
+    </div>
+  </footer>
+
+  <a class="sticky-cta" href="#wycena" aria-hidden="true" tabindex="-1">Umów wycenę</a>
+</body>
+</html>
