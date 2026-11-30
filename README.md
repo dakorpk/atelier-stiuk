@@ -50,7 +50,7 @@ npm run shots   # zrzuty ekranu telefon/komputer do zrzuty/
 
 ## Źródła
 
-- Fonty: [Fraunces](https://fonts.google.com/specimen/Fraunces), [Inter](https://fonts.google.com/specimen/Inter) (Google Fonts).
+- Fonty: [Fraunces](https://fonts.google.com/specimen/Fraunces), [Inter](https://fonts.google.com/specimen/Inter), licencja SIL OFL 1.1. Pliki leżą na własnym serwerze (`fonts/`, licencje obok), strona nie łączy się z Google Fonts. To fonty zmienne (Fraunces prosta i kursywa 400–900 z osią opsz, Inter 400–600) przycięte do ASCII, Latin-1, polskich liter i typograficznych znaków interpunkcyjnych, razem około 210 KB. Zestaw znaków jest ten sam co `unicode-range` w `css/style.css`. Test `fonts.spec.js` sprawdza, że obejmuje on każdy znak strony.
 - Grafika: rysowana w SVG i CSS, bez zdjęć.
 
 Autor: Oskar Piwowar ([github.com/dakorpk](https://github.com/dakorpk))

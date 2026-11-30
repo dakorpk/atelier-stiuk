@@ -1,5 +1,32 @@
 /* Atelier Stiuk — projekt pokazowy. Kierunek „Nowoczesny maksymalizm”: papier, kobalt, koral, ochra, zieleń. Mobile first. */
 
+/* Kroje z własnego serwera: fonty zmienne, podzbiór z polskimi znakami (zob. README).
+   Ten sam unicode-range we wszystkich plikach; test fonts.spec.js sprawdza, że obejmuje każdy znak strony. */
+@font-face {
+  font-family: 'Fraunces';
+  src: url('../fonts/fraunces-pl.woff2') format('woff2');
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+20-7E, U+A0-FF, U+104-107, U+118-119, U+141-144, U+15A-15B, U+179-17C, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+20AC, U+2190, U+2192;
+}
+@font-face {
+  font-family: 'Fraunces';
+  src: url('../fonts/fraunces-italic-pl.woff2') format('woff2');
+  font-weight: 400 900;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+20-7E, U+A0-FF, U+104-107, U+118-119, U+141-144, U+15A-15B, U+179-17C, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+20AC, U+2190, U+2192;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('../fonts/inter-pl.woff2') format('woff2');
+  font-weight: 400 600;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+20-7E, U+A0-FF, U+104-107, U+118-119, U+141-144, U+15A-15B, U+179-17C, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+20AC, U+2190, U+2192;
+}
+
 :root {
   --paper: #f4ecdf;
   --paper-2: #ebe0cf;
